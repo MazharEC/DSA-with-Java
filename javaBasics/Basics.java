@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
 public class Basics{
-    public static void main(String[] args) {
+//    public static void main(String[] args) {
         
        // System.out.println("hello");
 
@@ -13,9 +13,9 @@ public class Basics{
         //breakUses();
         //continueUses();
 
-        PrimeNumber();
+        //PrimeNumber();
 
-    }
+    //}
 
     public static void printStar(){
         for(int i=0; i<5; i++){
