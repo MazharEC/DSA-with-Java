@@ -75,21 +75,21 @@ public class Function {
         System.out.println("Binary conversion of " + decNum + "= " + binNum);
     }
     
-    public static void main(String[] args) {
+    // public static void main(String[] args) {
 
-        System.out.println(factorial(8));
-        System.out.println(BinomialCoefficient(6, 3));
-        System.out.println(isPrime(11));
+    //     System.out.println(factorial(8));
+    //     System.out.println(BinomialCoefficient(6, 3));
+    //     System.out.println(isPrime(11));
 
-        //Finding all prime number in a range
-        int n = 15;
-        for(int i=2; i<=n; i++){
-            if(isPrime(i)){
-                System.out.println(i + " is a prime number");
-            }    
-        }
+    //     //Finding all prime number in a range
+    //     int n = 15;
+    //     for(int i=2; i<=n; i++){
+    //         if(isPrime(i)){
+    //             System.out.println(i + " is a prime number");
+    //         }    
+    //     }
 
-        System.out.println(binaryToDecimal(1011011));
-        decToBIn(15);
-    }
+    //     System.out.println(binaryToDecimal(1011011));
+    //     decToBIn(15);
+    // }
 }
