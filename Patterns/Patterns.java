@@ -98,6 +98,66 @@ public class Patterns {
         }
     }
     
+    //Solid Rhombus patterns
+    public static void Rhombus(int n){
+
+        for(int i=1; i<=n; i++){
+            for(int j=1; j<=n-i; j++){
+                System.out.print("  ");
+            }
+
+            for(int j=1; j<=n; j++){
+                System.out.print("* ");
+            }
+            System.out.println();
+        }
+    }
+
+    //Hollow Rhombus patterns
+    public static void HollowRhombus(int n){
+
+        for(int i=1; i<=n; i++){
+            for(int j=1; j<=n-i; j++){
+                System.out.print("  ");
+            }
+
+            for(int j=1; j<=n; j++){
+                if(j==1 || j==n || i==1 || i==n){
+                    System.out.print("* ");
+                }
+                else{
+                    System.out.print("  ");
+                }
+            }
+            System.out.println();
+        }
+    }
+
+    //Diamond Pattern
+    public static void DiamondPattern(int n){
+        for(int i=1; i<=n; i++){
+            for(int j=1; j<=n-i; j++){
+                System.out.print("  ");
+            }
+            for(int j=1; j<=2*i - 1; j++){
+                System.out.print("* ");
+            }
+            
+            System.out.println();
+        }
+
+        for(int i=n; i>=1; i--){
+            for(int j=1; j<=n-i; j++){
+                System.out.print("  ");
+            }
+            for(int j=1; j<=2*i - 1; j++){
+                System.out.print("* ");
+            }
+            
+            System.out.println();
+        }
+    }
+
     public static void main(String[] args) {
         
         hollowRectangle(5,5);
@@ -106,5 +166,8 @@ public class Patterns {
         FloydsTriangle(5);
         ZeroOneTriangle(5);
         ButterflyPattern(5);
+        Rhombus(5);
+        HollowRhombus(5);
+        DiamondPattern(4);
     }
 }
