@@ -1,7 +1,5 @@
-package array;
+package sorting;
 import java.util.Arrays;
-import java.util.Collections;
-import java.util.*;
 
 public class BasicSorting {
 
@@ -96,7 +94,7 @@ public class BasicSorting {
         Arrays.sort(arr, 0, 3);// Inbuilt sort between index
         
         printArr(arr);
-        Arrays.sort(arr); //JaVa Inbuilt sorting
+        Arrays.sort(arr); //Java Inbuilt sorting
 
         //Arrays.sort(arr, 0, 3, Collections.reverseOrder()); // Need data type Primitive (INTEGER)
         
