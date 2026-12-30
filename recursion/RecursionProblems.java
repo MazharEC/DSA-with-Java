@@ -1,5 +1,4 @@
 package recursion;
-import java.util.*;
 
 public class RecursionProblems {
     
@@ -70,5 +69,56 @@ public class RecursionProblems {
     }
 
     //tiles placing  problem
+    public static int tilling(int n){
+        if(n == 0 || n == 1){
+            return 1;
+        }
+        //for vertical placing
+        int vertical = tilling(n-1);
+        //for horizontal placing
+        int horizontal = tilling(n-2);
+
+        return vertical + horizontal;
+    }
+
+    //remove duplicate in a string
+    public static void removeDuplicate(String str, int idx, StringBuilder newStr, boolean map[]){
+        if(idx == str.length()){
+            System.out.println(newStr);
+            return;
+        }
+
+        //logic
+        if(map[str.charAt(idx) - 'a'] == true){
+            removeDuplicate(str, idx+1, newStr, map);
+        } else {
+            newStr.append(str.charAt(idx));
+            map[str.charAt(idx)-'a'] = true;
+            removeDuplicate(str, idx+1, newStr, map);
+        }
+    }
+
+    //peoples pairing problem (combination)
+    public static int friendsPairing(int n){
+        if(n == 1 || n == 2){
+            return n;
+        }
+
+        return friendsPairing(n-1) + (n-1)*friendsPairing(n-2);
+    }
+
+    //print binary string without consecutive ones
+    public static void binString(int n, int lastPlace, String str){
+        if(n == 0){
+            System.out.println(str);
+            return;
+        }
+
+        binString(n-1, 0, str+"0");
+
+        if(lastPlace == 0){
+            binString(n-1, 1, str+"1");
+        }
+    }
     
 }
