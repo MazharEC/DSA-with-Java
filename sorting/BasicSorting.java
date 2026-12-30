@@ -104,5 +104,16 @@ public class BasicSorting {
         int nums[] = {1, 4, 1, 3, 4, 5, 7, 3};
         countingSort(nums);
         printArr(nums);
+
+        //OPTIMIZED sort
+
+        int arr2[] = {6, 3, 9, 5, 2, 8};
+        OptimizeSorting.mergeSort(arr2, 0, arr2.length-1);
+        OptimizeSorting.quickSort(arr2, 0, arr2.length-1);
+        OptimizeSorting.printArr(arr2);
+
+        int array[] = {4, 5, 6, 7, 0, 1, 2, 3};
+        int target = 2;
+        System.out.println(OptimizeSorting.search(array, target, 0, array.length-1));
     }
 }
